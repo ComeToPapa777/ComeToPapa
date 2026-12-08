@@ -8,7 +8,7 @@
 * **FACEIT Profile:** https://www.faceit.com/en/players/ComeToPapa-
 
 ## About
-**Luka Tkeshelashvili** (Georgian: ლუკა ტყეშელაშვილი), known in-game as **ComeToPapa-**, is a Georgian Counter-Strike 2 player competing on FACEIT (Top 3 Georgia, 3500+ ELO).
+**Luka Tkeshelashvili** (Georgian: ლუკა ტყეშელაშვილი), known in-game as **ComeToPapa-**, is a Georgian Counter-Strike 2 player competing on FACEIT (Top 3 Georgia, 3500+ ELO). 2nd Place in Georgia right now with 3566 elo
 
 
 
